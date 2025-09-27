@@ -15,7 +15,7 @@
   },
   "keywords": ["audio", "data-transfer", "high-frequency", "modem", "web-audio"],
   "author": "AidanTheBandit",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "devDependencies": {
     "@rollup/plugin-node-resolve": "^15.0.0",
     "@rollup/plugin-commonjs": "^25.0.0",
@@ -23,8 +23,9 @@
     "jest": "^29.0.0",
     "jest-environment-jsdom": "^29.0.0"
   },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/AidanTheBandit/Boop-Share.git"
-  }
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
 }
