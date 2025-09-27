@@ -1,0 +1,30 @@
+{
+  "name": "boop-share",
+  "version": "1.0.0",
+  "description": "A JavaScript library for sending and receiving data using high-frequency audio tones, similar to dial-up modems. Supports redundancy and compatibility with older and newer devices.",
+  "type": "module",
+  "main": "dist/boop-share.js",
+  "module": "dist/boop-share.mjs",
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  },
+  "keywords": ["audio", "data-transfer", "high-frequency", "modem", "web-audio"],
+  "author": "AidanTheBandit",
+  "license": "MIT",
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^15.0.0",
+    "@rollup/plugin-commonjs": "^25.0.0",
+    "rollup": "^3.0.0",
+    "jest": "^29.0.0",
+    "jest-environment-jsdom": "^29.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AidanTheBandit/Boop-Share.git"
+  }
+}
